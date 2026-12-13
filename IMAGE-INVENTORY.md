@@ -1,6 +1,6 @@
 # Image inventory: 2026 event photographs
 
-61 files in `2026-lwf-event-photos/`. 50 displayed once each. 11 repeat frames kept in the repository but not displayed.
+67 files in `2026-lwf-event-photos/`. 56 displayed once each. 11 repeat frames kept in the repository but not displayed.
 
 | File | Status | Page / note |
 |---|---|---|
@@ -65,3 +65,9 @@
 | IMG-20261212-WA0058.jpg | Used | policy.html |
 | IMG-20261212-WA0059.jpg | Used | programmes.html |
 | IMG-20261212-WA0060.jpg | Used | index.html |
+| IMG-20261213-WA0047.jpg | Used | index.html (homepage gallery, second set) |
+| IMG-20261213-WA0048.jpg | Used | index.html (homepage gallery, second set) |
+| IMG-20261213-WA0049.jpg | Used | index.html (homepage gallery, second set) |
+| IMG-20261213-WA0050.jpg | Used | index.html (homepage gallery, second set) |
+| IMG-20261213-WA0052.jpg | Used | index.html (homepage gallery, second set) |
+| IMG-20261213-WA0053.jpg | Used | index.html (homepage gallery, second set) |
