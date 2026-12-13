@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emezch93.github.io/lagos-waste-forum-2026/sitemap.xml
